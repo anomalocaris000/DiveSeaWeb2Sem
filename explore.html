@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - DiveSea</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="header">
+        <div class="container header-container">
+
+            <!-- Logo -->
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 6c3-1.5 5-1.5 8 0s5 1.5 8 0 5-1.5 8 0"/>
+                    <path d="M2 12c3-1.5 5-1.5 8 0s5 1.5 8 0 5-1.5 8 0"/>
+                    <path d="M2 18c3-1.5 5-1.5 8 0s5 1.5 8 0 5-1.5 8 0"/>
+                </svg>
+                <span>DiveSea</span>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="explore.html" class="nav-link">Explore</a></li>
+                    <li><a href="#" class="nav-link">Creators</a></li>
+                    <li><a href="#" class="nav-link">Stats</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header Buttons -->
+            <div class="header-actions">
+                <button class="btn btn-dark">Connect Wallet</button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- =========================
+         HERO EXPLORE
+    ========================== -->
+
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container">
+
+            <div class="explore-hero">
+                <h1 class="hero-title">Explore the World of NFTs</h1>
+                <p class="hero-text">
+                    Discover unique digital assets from talented creators around the world.
+                    Find your next favorite NFT collectible.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         FILTERS & SEARCH
+    ========================== -->
+
+    <section class="explore-section" style="padding: 40px 0;">
+        <div class="container">
+
+            <div class="explore-controls-extended">
+                
+                <!-- Search -->
+                <div class="search-box">
+                    <input type="text" id="explore-search" class="search-input" placeholder="Search by name or creator...">
+                </div>
+
+                <!-- Filters -->
+                <div class="filters-row">
+                    <select id="price-filter" class="filter-select">
+                        <option value="">All Price Ranges</option>
+                        <option value="under-1">Under 1 ETH</option>
+                        <option value="1-5">1 - 5 ETH</option>
+                        <option value="5-10">5 - 10 ETH</option>
+                        <option value="over-10">Over 10 ETH</option>
+                    </select>
+
+                    <select id="rarity-filter" class="filter-select">
+                        <option value="">All Rarities</option>
+                        <option value="common">Common</option>
+                        <option value="rare">Rare</option>
+                        <option value="epic">Epic</option>
+                        <option value="legendary">Legendary</option>
+                    </select>
+
+                    <select id="sort-filter" class="filter-select">
+                        <option value="newest">Newest</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         NFT GRID
+    ========================== -->
+
+    <section class="explore-grid-section">
+        <div class="container">
+
+            <div class="nft-grid">
+
+                <!-- NFT 1 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-1.png" alt="Neon Dream">
+                        <div class="nft-badge">Rare</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Neon Dream</h3>
+                        <p class="nft-creator">by Alex CA</p>
+                        <p class="nft-desc">Neon cyberpunk artwork with vibrant colors</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">1.25 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">234</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 2 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-2.png" alt="Cyber City">
+                        <div class="nft-badge">Epic</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Cyber City</h3>
+                        <p class="nft-creator">by John Doe</p>
+                        <p class="nft-desc">Futuristic cityscape digital art</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">2.05 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">156</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 3 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-3.png" alt="Galaxy Art">
+                        <div class="nft-badge">Legendary</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Galaxy Art</h3>
+                        <p class="nft-creator">by Crypto Max</p>
+                        <p class="nft-desc">Space and cosmos inspired abstract art</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">1.90 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">89</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 4 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-4.png" alt="Ocean Wave">
+                        <div class="nft-badge">Rare</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Ocean Wave</h3>
+                        <p class="nft-creator">by NFT King</p>
+                        <p class="nft-desc">Beautiful ocean and water themed digital art</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">3.10 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">412</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 5 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-1.png" alt="Sunset Dream">
+                        <div class="nft-badge">Rare</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Sunset Dream</h3>
+                        <p class="nft-creator">by Emma Studio</p>
+                        <p class="nft-desc">Warm sunset colors and peaceful vibes</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">0.95 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">567</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 6 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-2.png" alt="Digital Forest">
+                        <div class="nft-badge">Epic</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Digital Forest</h3>
+                        <p class="nft-creator">by Nature Crew</p>
+                        <p class="nft-desc">Nature inspired digital landscape art</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">1.75 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">234</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 7 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-3.png" alt="Abstract Waves">
+                        <div class="nft-badge">Legendary</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Abstract Waves</h3>
+                        <p class="nft-creator">by Wave Master</p>
+                        <p class="nft-desc">Flowing waves and abstract motion art</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">2.85 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">123</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+                <!-- NFT 8 -->
+                <div class="nft-card-extended">
+                    <div class="nft-image">
+                        <img src="pictures/nft-4.png" alt="Crystal Light">
+                        <div class="nft-badge">Epic</div>
+                    </div>
+                    <div class="nft-card-body">
+                        <h3 class="nft-title">Crystal Light</h3>
+                        <p class="nft-creator">by Light Works</p>
+                        <p class="nft-desc">Crystalline structures with light effects</p>
+                        
+                        <div class="nft-stats">
+                            <div class="stat">
+                                <span class="stat-label">Floor Price</span>
+                                <span class="stat-value">2.45 ETH</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Owners</span>
+                                <span class="stat-value">345</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%; margin-top: 15px;">View Details</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" style="text-align: center; margin-top: 60px;">
+                <button class="btn btn-dark">← Previous</button>
+                <span style="margin: 0 20px; font-weight: 600;">Page 1 of 5</span>
+                <button class="btn btn-dark">Next →</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         INFO SECTION
+    ========================== -->
+
+    <section class="explore-info" style="padding: 80px 0; background: #f9f9f9;">
+        <div class="container">
+
+            <div class="info-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: 40px;">
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">🎨</div>
+                    <h3>Unique Collections</h3>
+                    <p>Explore thousands of unique NFT collections from talented creators worldwide.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">💰</div>
+                    <h3>Fair Pricing</h3>
+                    <p>Transparent pricing with real-time market data and no hidden fees.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">🔒</div>
+                    <h3>Secure Trading</h3>
+                    <p>Built on blockchain technology for safe and verified transactions.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">⭐</div>
+                    <h3>Top Creators</h3>
+                    <p>Discover works from verified artists and established NFT creators.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">🌍</div>
+                    <h3>Global Community</h3>
+                    <p>Join millions of collectors and creators from across the globe.</p>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-icon" style="font-size: 40px; margin-bottom: 15px;">📊</div>
+                    <h3>Analytics & Stats</h3>
+                    <p>Track trends, prices, and performance of your NFT portfolio.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         CTA SECTION
+    ========================== -->
+
+    <section class="cta" style="padding: 80px 0; background: linear-gradient(135deg, #141416 0%, #282a2f 100%); color: white; text-align: center;">
+        <div class="container">
+
+            <h2 style="font-size: 36px; margin-bottom: 20px;">Ready to Start Collecting?</h2>
+            <p style="font-size: 18px; margin-bottom: 40px; opacity: 0.9;">
+                Connect your wallet and explore thousands of amazing NFTs today.
+            </p>
+
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <button class="btn btn-primary">Connect Wallet</button>
+                <a href="index.html" class="btn btn-light">Back to Home</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer" style="background: #141416; color: white; padding: 40px 0; margin-top: 0;">
+        <div class="container footer-container">
+
+            <div class="footer-left">
+                <div class="footer-logo" style="font-size: 24px; font-weight: 800; margin-bottom: 15px;">DiveSea</div>
+                <p style="opacity: 0.7;">The world's largest NFT marketplace. Buy, sell and discover digital art.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Marketplace</h4>
+                <a href="#">Explore</a>
+                <a href="#">NFTs</a>
+                <a href="#">Collections</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Blog</a>
+                <a href="#">Support</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <a href="#">Twitter</a>
+                <a href="#">Discord</a>
+                <a href="#">Email</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom" style="border-top: 1px solid rgba(255,255,255,0.1); margin-top: 30px; padding-top: 20px; text-align: center; opacity: 0.7;">
+            <p>© 2026 DiveSea. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
